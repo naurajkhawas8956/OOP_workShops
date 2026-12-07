@@ -1,4 +1,4 @@
-package weeek1;
+package week1;
 
 public class q2 {
 	public static void main(String[] args) {
