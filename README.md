@@ -7,7 +7,7 @@ All code is written in **Java** using the **Eclipse IDE**.
 |----------|-------|---------|-------|
 | Week 1 | Java basics | `week1` | `q1.java` to `Q12.java` |
 | Week 2 | Inheritance and Abstraction | `week2` | `Q1.java` to `Q12.java` |
-
+| Week 3 | Encapsulation, Polymorphism and Casting | `week3` | `Q1.java` to `Q14.java` |
 ---
 
 ## Week 1 - Java Basics
