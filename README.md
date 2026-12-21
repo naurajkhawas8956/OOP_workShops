@@ -29,6 +29,15 @@ In these programs I used the `extends` keyword to make single, multilevel, hiera
 I made one file for each question inside the `week2` package, and each file has its own `main` method. Q1 to Q4 show the types of inheritance (Vehicle/Car, Person/Employee/Manager, Animal/Dog/Cat, and Eagle with a class and an interface). Q5 and Q6 show `super`. Q7 and Q8 use abstract classes (Shape with Circle and Rectangle, and Appliance with WashingMachine). Q9 to Q11 use interfaces and multiple interfaces (Runnable, Swimable/Flyable, Readable/Writable). Q12 solves the conflict of two default `show()` methods by overriding it and calling `A.super.show()` and `B.super.show()`. I ran every program in Eclipse and checked the output.
 
 ---
+## Week 3 - Encapsulation, Polymorphism and Casting
+
+This was the third workshop and it is about encapsulation, immutable objects, polymorphism, final, and upcasting and downcasting. It has 14 programs that use a competitor class (`XXXCompetitor`) and its child classes.
+
+In these programs I used private fields with getters and setters, and I added validation in the setters, so the level can only be Beginner, Intermediate or Advanced and the competitor ID cannot be negative. I made an immutable `Name` class with a final class, final fields and no setters. For polymorphism I made `BeginnerCompetitor`, `IntermediateCompetitor` and `AdvancedCompetitor`, and each one overrides `getOverallScore()`. I also overloaded `getOverallScore()` to calculate an average and a weighted average. I used a final field for `competitorID` and a final method `displayRules()` in a `CompetitionRules` class.
+
+I made one file for each question inside the `week3` package, and each file has its own `main` method. `q1` and `q2` cover encapsulation and validation, `q3` covers the immutable `Name` class, `q4` and `q5` cover overriding, overloading and runtime polymorphism, and `q6` and `q7` cover final. `q8` to `q10` use upcasting with `Competitor`, `ArcheryCompetitor`, `EsportsCompetitor` and `ShootingCompetitor`, and store them in an `ArrayList<Competitor>`. `q11` to `q13` use downcasting and `instanceof` to call child-only methods safely. `q14` catches a `ClassCastException` when a wrong downcast is done. I ran every program in Eclipse and checked the output.
+
+---
 
 ## How to run the code
 1. Clone this repository: `git clone https://github.com/naurajkhawas8956/OOP_workShops.git`
