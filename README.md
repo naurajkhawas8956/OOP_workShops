@@ -38,7 +38,14 @@ In these programs I used private fields with getters and setters, and I added va
 I made one file for each question inside the `week3` package, and each file has its own `main` method. `q1` and `q2` cover encapsulation and validation, `q3` covers the immutable `Name` class, `q4` and `q5` cover overriding, overloading and runtime polymorphism, and `q6` and `q7` cover final. `q8` to `q10` use upcasting with `Competitor`, `ArcheryCompetitor`, `EsportsCompetitor` and `ShootingCompetitor`, and store them in an `ArrayList<Competitor>`. `q11` to `q13` use downcasting and `instanceof` to call child-only methods safely. `q14` catches a `ClassCastException` when a wrong downcast is done. I ran every program in Eclipse and checked the output.
 
 ---
+Week 4 - Exception Handling
 
+This was the fourth workshop and it is about exception handling in Java. It has 25 small programs that show what happens when something goes wrong in a program, and how we can handle it so the program does not crash. It also explains the difference between an Exception and an Error, and between checked and unchecked exceptions.
+
+In these programs I used try, catch and finally, multiple catch blocks, nested try-catch and multi-catch with |. I used throw to raise an exception and throws to pass it to the calling method. I also made custom exceptions like InvalidAgeException, used try-with-resources to read a file, and practised exception propagation, rethrowing and exception chaining.
+
+I made a separate class for each question inside the week4 package, from Q1 to Q25, and one Main class with a single main method that runs all of them in order. Some questions take input from the user with Scanner, such as a number, marks or a filename. The file reading programs use sample.txt. I ran the program in Eclipse and checked the output.
+---
 ## How to run the code
 1. Clone this repository: `git clone https://github.com/naurajkhawas8956/OOP_workShops.git`
 2. Open Eclipse and import the project (File > Import > Existing Projects into Workspace).
