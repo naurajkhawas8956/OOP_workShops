@@ -44,7 +44,9 @@ This was the fourth workshop and it is about exception handling in Java. It has 
 
 In these programs I used `try`, `catch` and `finally`, multiple catch blocks, nested try-catch and multi-catch with `|`. I used `throw` to raise an exception and `throws` to pass it to the calling method. I also made custom exceptions like `InvalidAgeException`, used try-with-resources to read a file, and practised exception propagation, rethrowing and exception chaining.
 
-I made a separate class for each question inside the `week4` package, from `Q1` to `Q25`, and one `Main` class with a single `main` method that runs all of them in order. Some questions take input from the user with `Scanner`, such as a number, marks or a filename. The file reading programs use `sample.txt`. I ran the program in Eclipse and checked the output.
+I made a separate class for each question inside the `week4` package, from `Q1` to `Q25`, and one `Main` class with a single `main` method that runs all of them in order. Some questions take input from the user with `Scanner`, such as a number, marks or a filename. The file reading 
+programs use `sample.txt`. I ran the program in Eclipse and checked the output.
+
 ---
 ## How to run the code
 1. Clone this repository: `git clone https://github.com/naurajkhawas8956/OOP_workShops.git`
